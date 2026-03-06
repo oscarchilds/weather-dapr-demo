@@ -1,0 +1,6 @@
+@WeatherDaprDemo.Api_HostAddress = http://localhost:5151
+
+GET {{WeatherDaprDemo.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
