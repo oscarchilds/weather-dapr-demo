@@ -1,5 +1,7 @@
 <Solution>
   <Project Path="WeatherDaprDemo.Api/WeatherDaprDemo.Api.csproj" />
   <Project Path="WeatherDaprDemo.AppHost/WeatherDaprDemo.AppHost.csproj" />
+  <Project Path="WeatherDaprDemo.Importer/WeatherDaprDemo.Importer.csproj" />
   <Project Path="WeatherDaprDemo.ServiceDefaults/WeatherDaprDemo.ServiceDefaults.csproj" />
+  <Project Path="WeatherDaprDemo.Sync/WeatherDaprDemo.Sync.csproj" />
 </Solution>

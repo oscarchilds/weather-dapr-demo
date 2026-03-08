@@ -10,6 +10,12 @@
 
   <ItemGroup>
     <ProjectReference Include="..\WeatherDaprDemo.Api\WeatherDaprDemo.Api.csproj" IsAspireProjectResource="true" />
+    <ProjectReference Include="..\WeatherDaprDemo.Sync\WeatherDaprDemo.Sync.csproj" IsAspireProjectResource="true" />
+    <ProjectReference Include="..\WeatherDaprDemo.Importer\WeatherDaprDemo.Importer.csproj" IsAspireProjectResource="true" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Aspire.Hosting.Dapr" Version="13.0.0" />
   </ItemGroup>
 
 </Project>
